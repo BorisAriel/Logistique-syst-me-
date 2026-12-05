@@ -1,0 +1,6 @@
+{
+  "name": "Atlas - Supply Chain Assistant",
+  "description": "Assistant IA intelligent et tour de contrôle logistique pour le suivi des expéditions mondiales et la gestion des aléas de fret.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
